@@ -5,57 +5,156 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Siege Rift</title>
 <meta name="description" content="Siege Rift is a real-time strategy battle for Android: recruit an army, choose Fantasy or Sci-Fi, and bring down the enemy tower.">
+<meta name="theme-color" content="#1c1236">
 <link rel="icon" href="icon.png">
-<style>
-  @font-face { font-family: "Jersey 20"; src: url("jersey20.ttf") format("truetype"); font-display: swap; }
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #e8e4f0; background: #14101f; margin: 0; }
-  main { max-width: 1000px; margin: 0 auto; padding: 24px 20px 48px; }
-  h1, h2 { font-family: "Jersey 20", system-ui, sans-serif; font-weight: 400; color: #ffd36b; line-height: 1.15; }
-  h1 { font-size: 3rem; margin: 1.2rem 0 0.2rem; }
-  h2 { font-size: 2rem; margin: 2.4rem 0 0.6rem; }
-  img, video { max-width: 100%; height: auto; border-radius: 6px; display: block; }
-  img.banner, video { width: 100%; }
-  video { aspect-ratio: 16 / 9; background: #000; }
-  .banner, video, .shots img { border: 2px solid #a8743a; box-sizing: border-box; }
-  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin: 1rem 0; }
-  strong { color: #fff; }
-  a { color: #8fc2ff; }
-  footer { border-top: 1px solid #40365a; margin-top: 2.5rem; padding-top: 1rem; font-size: 0.95rem; color: #b5adc8; }
-</style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Siege Rift">
+<meta property="og:description" content="Siege Rift is a real-time strategy battle for Android: recruit an army, choose Fantasy or Sci-Fi, and bring down the enemy tower.">
+<meta property="og:url" content="https://phlotagaming.github.io/">
+<meta property="og:image" content="https://phlotagaming.github.io/banner.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="art/units.css">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
-<img class="banner" src="banner.jpg" width="1024" height="500" alt="Siege Rift: a fantasy army and a sci-fi army meet at the rift">
-<h1>Siege Rift</h1>
-<p>Siege Rift is a real-time strategy battle for Android phones by PhlotaGaming. Recruit soldiers, answer what your opponent sends, and push down the lane until their tower falls.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><img src="icon.png" width="36" height="36" alt="">Siege Rift</a>
+  <nav aria-label="Main"><a href="#armies">Armies</a><a href="#trailer">Trailer</a><a href="#campaign">Campaign</a></nav>
+</div></header>
+<main id="main">
+<img class="hero" src="art/hero_1920.webp" srcset="art/hero_1100.webp 1100w, art/hero_1920.webp 1920w" sizes="max(100vw, 750px)" width="1920" height="1080" fetchpriority="high" alt="Siege Rift: a fantasy army and a sci-fi army meet at the rift">
 
-<h2>Trailer</h2>
-<video controls preload="none" poster="battle.jpg" width="1280" height="720" src="trailer.mp4">Your browser cannot play this video.</video>
+<section class="intro"><div class="wrap">
+  <h1>Raise an army. Break their tower.</h1>
+  <div>
+    <p>Siege Rift is a real-time strategy battle for Android phones by PhlotaGaming. Recruit soldiers, answer what your opponent sends, and push down the lane until their tower falls.</p>
+    <p><a class="button" href="#trailer">Watch the trailer</a></p>
+  </div>
+</div></section>
 
-<h2>Pictures from the game</h2>
-<div class="shots">
-<img src="battle.jpg" width="1280" height="720" loading="lazy" alt="Fantasy knights, archers and arcanists fight a sci-fi army in the snow while a firestorm strikes">
-<img src="scifi.jpg" width="1280" height="720" loading="lazy" alt="A sci-fi army with a tank and a chopper drops a carpet bomb">
-<img src="siege.jpg" width="1280" height="720" loading="lazy" alt="A fantasy army attacks the enemy's sci-fi tower">
-<img src="path.jpg" width="1280" height="720" loading="lazy" alt="The choice of the Fantasy age for the tower">
-<img src="map.jpg" width="1280" height="720" loading="lazy" alt="The campaign map with fifteen battles on both sides of the rift">
-<img src="campaign.jpg" width="1280" height="720" loading="lazy" alt="The last campaign battle, in front of the enemy capital">
-</div>
+<section id="armies" class="ages" aria-labelledby="armies-title">
+  <h2 id="armies-title">Which age will you choose?</h2>
+  <p class="under">Every battle starts in the primitive age. Then your tower picks one path, and it is final for the match.</p>
+  <input type="radio" name="age" id="pick-fantasy" checked>
+  <input type="radio" name="age" id="pick-scifi">
+  <input type="checkbox" id="hold">
+  <div class="switch"><label class="gold" for="pick-fantasy">Fantasy</label><label class="cyan" for="pick-scifi">Sci-Fi</label><label class="hold" for="hold">Pause march</label></div>
+  <div class="age fantasy">
+    <div class="scene" role="img" aria-label="The Fantasy army marches out of its tower">
+      <i class="unit warden" style="--i:0"></i>
+      <i class="unit ranger" style="--i:1"></i>
+      <i class="unit dragon air" style="--i:2"></i>
+      <i class="unit arcanist" style="--i:3"></i>
+      <i class="unit horseman" style="--i:4"></i>
+      <i class="unit golem" style="--i:5"></i>
+      <i class="unit cleric" style="--i:6"></i>
+      <i class="unit angel air" style="--i:7"></i>
+      <i class="unit pyromancer" style="--i:8"></i>
+      <i class="unit rogue" style="--i:9"></i>
+      <i class="unit demon" style="--i:10"></i>
+      <i class="unit centaur" style="--i:11"></i>
+    </div>
+    <div class="soil"><div class="wrap">
+      <p class="lead">Steel, bows and fire. Fantasy fields knights and mages, with Dragons and Angels overhead.</p>
+      <ul class="roster">
+      <li><span class="stand"><i class="unit warden"></i></span><div><h3>Knight</h3><p>Plate-armoured infantry: the backbone of the front line.</p></div></li>
+      <li><span class="stand"><i class="unit ranger"></i></span><div><h3>Archer</h3><p>A longbow with greater range than any other basic unit.</p></div></li>
+      <li><span class="stand"><i class="unit arcanist"></i></span><div><h3>Arcanist</h3><p>A battle mage whose fire bolts set enemies ablaze.</p></div></li>
+      <li><span class="stand"><i class="unit horseman"></i></span><div><h3>Horseman</h3><p>Spear cavalry that rides down the lane faster than any foot soldier.</p></div></li>
+      <li><span class="stand"><i class="unit cleric"></i></span><div><h3>Cleric</h3><p>Never attacks. Heals the most injured ally in range.</p></div></li>
+      <li><span class="stand"><i class="unit pyromancer"></i></span><div><h3>Pyromancer</h3><p>A fire mage. Every hit burns.</p></div></li>
+      <li><span class="stand"><i class="unit rogue"></i></span><div><h3>Rogue</h3><p>Throws knives from range, then switches to a poisoned dagger.</p></div></li>
+      <li><span class="stand"><i class="unit centaur"></i></span><div><h3>Centaur</h3><p>Outruns and outranges most of the battlefield.</p></div></li>
+      <li><span class="stand"><i class="unit golem"></i></span><div><h3>Stone Golem</h3><p>Smashes the ground and hits up to ten enemies at once.</p></div></li>
+      <li><span class="stand"><i class="unit dragon"></i></span><div><h3>Dragon</h3><p>Flies over the lane and breathes fire on everything below.</p></div></li>
+      <li><span class="stand"><i class="unit angel"></i></span><div><h3>Angel</h3><p>Fights in the air and mends the army.</p></div></li>
+      <li><span class="stand"><i class="unit demon"></i></span><div><h3>Demon</h3><p>Its presence saps the strength of everyone who faces it.</p></div></li>
+      </ul>
+    </div></div>
+  </div>
+  <div class="age scifi">
+    <div class="scene" role="img" aria-label="The Sci-Fi army marches out of its tower">
+      <i class="unit combatant" style="--i:0"></i>
+      <i class="unit gunner" style="--i:1"></i>
+      <i class="unit chopper air" style="--i:2"></i>
+      <i class="unit flamethrower" style="--i:3"></i>
+      <i class="unit ltv" style="--i:4"></i>
+      <i class="unit siege_tank" style="--i:5"></i>
+      <i class="unit medic" style="--i:6"></i>
+      <i class="unit super_soldier" style="--i:7"></i>
+      <i class="unit marksman" style="--i:8"></i>
+      <i class="unit chemist" style="--i:9"></i>
+      <i class="unit xenovor" style="--i:10"></i>
+      <i class="unit mind_spider" style="--i:11"></i>
+    </div>
+    <div class="soil"><div class="wrap">
+      <p class="lead">Rifles, armour and rotors. Sci-Fi rolls in with Tanks and Choppers behind its troopers.</p>
+      <ul class="roster">
+      <li><span class="stand"><i class="unit combatant"></i></span><div><h3>Combatant</h3><p>An armoured trooper built for close combat.</p></div></li>
+      <li><span class="stand"><i class="unit gunner"></i></span><div><h3>Gunner</h3><p>A rifleman with long-range automatic fire.</p></div></li>
+      <li><span class="stand"><i class="unit flamethrower"></i></span><div><h3>Flamethrower</h3><p>Sprays a cone of fire that engulfs groups.</p></div></li>
+      <li><span class="stand"><i class="unit ltv"></i></span><div><h3>LTV</h3><p>A light vehicle with a mounted gun. Strong against Dragons.</p></div></li>
+      <li><span class="stand"><i class="unit medic"></i></span><div><h3>Medic</h3><p>Never attacks. Heals the most injured ally in range.</p></div></li>
+      <li><span class="stand"><i class="unit marksman"></i></span><div><h3>Marksman</h3><p>A sniper with the longest range in the game.</p></div></li>
+      <li><span class="stand"><i class="unit chemist"></i></span><div><h3>Chemist</h3><p>Lobs gas grenades and poisons up close.</p></div></li>
+      <li><span class="stand"><i class="unit mind_spider"></i></span><div><h3>Mind Spider</h3><p>Burrows in mid-lane and waits. It would rather borrow a body than fight.</p></div></li>
+      <li><span class="stand"><i class="unit siege_tank"></i></span><div><h3>Tank</h3><p>Its shells hit every ground unit in the blast.</p></div></li>
+      <li><span class="stand"><i class="unit chopper"></i></span><div><h3>Chopper</h3><p>An attack helicopter with incendiary rockets.</p></div></li>
+      <li><span class="stand"><i class="unit super_soldier"></i></span><div><h3>Super Soldier</h3><p>Rifle, blade or energy: always the one its target is weakest to.</p></div></li>
+      <li><span class="stand"><i class="unit xenovor"></i></span><div><h3>Xenovor</h3><p>An alien soldier whose warband fights harder at its side.</p></div></li>
+      </ul>
+    </div></div>
+  </div>
+</section>
 
-<h2>How it plays</h2>
-<ul>
-  <li><strong>Counters decide fights.</strong> Melee beats ranged, ranged beats specialists, specialists beat melee.</li>
-  <li><strong>One choice per match.</strong> Every battle starts in the primitive age. Your tower then becomes Fantasy or Sci-Fi, each with its own army.</li>
-  <li><strong>Spells and fog.</strong> Spend aether on spells, and scout: you only see what your tower and units see.</li>
-  <li><strong>Online or alone.</strong> Play casual and ranked matches against other players, or the AI at three difficulties.</li>
-  <li><strong>A campaign.</strong> The War of Unification: 15 battles across the rift, for Fantasy or Sci-Fi.</li>
-  <li><strong>Unlocks are earned.</strong> Playing earns Rift Essence, which unlocks more units and spells for good. Rift Essence is not sold.</li>
-</ul>
+<section class="counters"><div class="wrap">
+  <h2>Every basic unit has a counter</h2>
+  <p class="under">Watch what comes down the lane, then recruit the answer.</p>
+  <ul>
+    <li><div class="duel"><i class="unit warden"></i><i class="unit ranger_enemy lost"></i></div><h3>Melee beats ranged</h3><p>Knights and Combatants cut down shooters.</p></li>
+    <li><div class="duel"><i class="unit ranger"></i><i class="unit arcanist_enemy lost"></i></div><h3>Ranged beats specialists</h3><p>Archers and Gunners pick off casters.</p></li>
+    <li><div class="duel"><i class="unit arcanist"></i><i class="unit warden_enemy lost"></i></div><h3>Specialists beat melee</h3><p>Arcanists and Flamethrowers burn the front line.</p></li>
+  </ul>
+</div></section>
 
-<h2>Your account and Google Play Games</h2>
-<p>You can play without giving a name or email. If you choose <strong>Link Google Play</strong>, when the game first asks or later in the settings, it uses your Google Play Games sign-in for one purpose: to recognise you, so that your Rift Essence and unlocks return after a reinstall or on a new phone. It does not read your email, contacts or other Google data. The <a href="/iota-privacy/">privacy policy</a> has the details, and you can <a href="/delete-data.html">delete your data</a> at any time.</p>
-<footer>PhlotaGaming, United States · <a href="mailto:phlotagaming@gmail.com">phlotagaming@gmail.com</a><br>
-<a href="/">Siege Rift</a> · <a href="/iota-privacy/">Privacy policy</a> · <a href="/delete-data.html">Delete your data</a></footer>
+<section id="trailer" class="trailer"><div class="wrap">
+  <h2>See it in motion</h2>
+  <video controls preload="none" poster="battle.jpg" width="1280" height="720" src="trailer.mp4">Your browser cannot play this video.</video>
+</div></section>
+
+<section id="campaign" class="campaign"><div class="wrap">
+  <a class="map" href="map.jpg"><img src="map.jpg" width="1280" height="720" loading="lazy" alt="The campaign map with fifteen battles on both sides of the rift"></a>
+  <div>
+    <h2>The War of Unification</h2>
+    <p>Lead one people from its first village to the end of the war: a single-player campaign of 15 battles in five eras.</p>
+    <p>Choose Fantasy or Sci-Fi. Each has its own army, enemies and ending, and your choices last to the final battle.</p>
+  </div>
+</div></section>
+
+<section class="more"><div class="wrap">
+  <h2>On the battlefield</h2>
+  <div class="shots">
+    <figure><a href="scifi.jpg"><img src="scifi.jpg" width="1280" height="720" loading="lazy" alt="A sci-fi army with a tank and a chopper drops a carpet bomb"></a><figcaption>Spend aether on spells such as Carpet Bomb.</figcaption></figure>
+    <figure><a href="siege.jpg"><img src="siege.jpg" width="1280" height="720" loading="lazy" alt="A fantasy army attacks the enemy's sci-fi tower"></a><figcaption>Scout ahead: you only see what your tower and units see.</figcaption></figure>
+    <figure><a href="campaign.jpg"><img src="campaign.jpg" width="1280" height="720" loading="lazy" alt="The last campaign battle, in front of the enemy capital"></a><figcaption>Fight all the way to the enemy capital.</figcaption></figure>
+  </div>
+  <dl>
+    <div><dt>Online or alone</dt><dd>Casual and ranked matches against other players, or the AI at three difficulties.</dd></div>
+    <div><dt>Unlocks are earned</dt><dd>Playing earns Rift Essence, which unlocks more units and spells for good. Rift Essence is not sold.</dd></div>
+  </dl>
+</div></section>
+
+<section class="account"><div class="wrap">
+  <h2>Your account and Google Play Games</h2>
+  <p>You can play without giving a name or email. If you choose <strong>Link Google Play</strong>, when the game first asks or later in the settings, it uses your Google Play Games sign-in for one purpose: to recognise you, so that your Rift Essence and unlocks return after a reinstall or on a new phone. It does not read your email, contacts or other Google data. The <a href="/iota-privacy/">privacy policy</a> has the details, and you can <a href="/delete-data.html">delete your data</a> at any time.</p>
+</div></section>
 </main>
+<footer><div class="wrap">
+  <p>PhlotaGaming, United States<br><a href="mailto:phlotagaming@gmail.com">phlotagaming@gmail.com</a></p>
+  <p><a href="/">Siege Rift</a> <a href="/iota-privacy/">Privacy policy</a> <a href="/delete-data.html">Delete your data</a></p>
+</div></footer>
 </body>
 </html>
