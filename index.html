@@ -7,38 +7,53 @@
 <meta name="description" content="Siege Rift is a real-time strategy battle for Android: recruit an army, choose Fantasy or Sci-Fi, and bring down the enemy tower.">
 <link rel="icon" href="icon.png">
 <style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1d1f24; background: #fafafa; margin: 0; }
-  main { max-width: 860px; margin: 0 auto; padding: 24px 20px 48px; }
-  h1 { font-size: 1.9rem; margin: 1.2rem 0 0.2rem; }
-  h2 { font-size: 1.25rem; margin-top: 2rem; }
-  img { max-width: 100%; height: auto; border-radius: 8px; display: block; }
-  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 1.5rem 0; }
-  a { color: #1f5fbf; }
-  footer { border-top: 1px solid #ddd; margin-top: 2.5rem; padding-top: 1rem; font-size: 0.95rem; color: #555; }
+  @font-face { font-family: "Jersey 20"; src: url("jersey20.ttf") format("truetype"); font-display: swap; }
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #e8e4f0; background: #14101f; margin: 0; }
+  main { max-width: 1000px; margin: 0 auto; padding: 24px 20px 48px; }
+  h1, h2 { font-family: "Jersey 20", system-ui, sans-serif; font-weight: 400; color: #ffd36b; line-height: 1.15; }
+  h1 { font-size: 3rem; margin: 1.2rem 0 0.2rem; }
+  h2 { font-size: 2rem; margin: 2.4rem 0 0.6rem; }
+  img, video { max-width: 100%; height: auto; border-radius: 6px; display: block; }
+  img.banner, video { width: 100%; }
+  video { aspect-ratio: 16 / 9; background: #000; }
+  .banner, video, .shots img { border: 2px solid #a8743a; box-sizing: border-box; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; margin: 1rem 0; }
+  strong { color: #fff; }
+  a { color: #8fc2ff; }
+  footer { border-top: 1px solid #40365a; margin-top: 2.5rem; padding-top: 1rem; font-size: 0.95rem; color: #b5adc8; }
 </style>
 </head>
 <body>
 <main>
-<img src="banner.jpg" width="1024" height="500" alt="Siege Rift: a fantasy army and a sci-fi army meet at the rift">
+<img class="banner" src="banner.jpg" width="1024" height="500" alt="Siege Rift: a fantasy army and a sci-fi army meet at the rift">
 <h1>Siege Rift</h1>
 <p>Siege Rift is a real-time strategy battle for Android phones by PhlotaGaming. Recruit soldiers, answer what your opponent sends, and push down the lane until their tower falls.</p>
 
+<h2>Trailer</h2>
+<video controls preload="none" poster="battle.jpg" width="1280" height="720" src="trailer.mp4">Your browser cannot play this video.</video>
+
+<h2>Pictures from the game</h2>
 <div class="shots">
-<img src="battle.jpg" width="1280" height="720" alt="Sci-fi soldiers defend their tower against a clubber">
-<img src="spell.jpg" width="1280" height="720" alt="A fantasy tower protected by a wall of fire">
+<img src="battle.jpg" width="1280" height="720" loading="lazy" alt="Fantasy knights, archers and arcanists fight a sci-fi army in the snow while a firestorm strikes">
+<img src="scifi.jpg" width="1280" height="720" loading="lazy" alt="A sci-fi army with a tank and a chopper drops a carpet bomb">
+<img src="siege.jpg" width="1280" height="720" loading="lazy" alt="A fantasy army attacks the enemy's sci-fi tower">
+<img src="path.jpg" width="1280" height="720" loading="lazy" alt="The choice of the Fantasy age for the tower">
+<img src="map.jpg" width="1280" height="720" loading="lazy" alt="The campaign map with fifteen battles on both sides of the rift">
+<img src="campaign.jpg" width="1280" height="720" loading="lazy" alt="The last campaign battle, in front of the enemy capital">
 </div>
 
 <h2>How it plays</h2>
 <ul>
   <li><strong>Counters decide fights.</strong> Melee beats ranged, ranged beats specialists, specialists beat melee.</li>
   <li><strong>One choice per match.</strong> Every battle starts in the primitive age. Your tower then becomes Fantasy or Sci-Fi, each with its own army.</li>
-  <li><strong>Spells and fog.</strong> Spend mana on spells, and scout: you only see what your tower and units see.</li>
+  <li><strong>Spells and fog.</strong> Spend aether on spells, and scout: you only see what your tower and units see.</li>
   <li><strong>Online or alone.</strong> Play casual and ranked matches against other players, or the AI at three difficulties.</li>
-  <li><strong>Unlocks are earned.</strong> Playing earns Essence, which unlocks more units and spells for good. Essence is not sold.</li>
+  <li><strong>A campaign.</strong> The War of Unification: 15 battles across the rift, for Fantasy or Sci-Fi.</li>
+  <li><strong>Unlocks are earned.</strong> Playing earns Rift Essence, which unlocks more units and spells for good. Rift Essence is not sold.</li>
 </ul>
 
 <h2>Your account and Google Play Games</h2>
-<p>You can play without giving a name or email. If you choose <strong>Link Google Play</strong>, when the game first asks or later in the settings, it uses your Google Play Games sign-in for one purpose: to recognise you, so that your Essence and unlocks return after a reinstall or on a new phone. It does not read your email, contacts or other Google data. The <a href="/iota-privacy/">privacy policy</a> has the details, and you can <a href="/delete-data.html">delete your data</a> at any time.</p>
+<p>You can play without giving a name or email. If you choose <strong>Link Google Play</strong>, when the game first asks or later in the settings, it uses your Google Play Games sign-in for one purpose: to recognise you, so that your Rift Essence and unlocks return after a reinstall or on a new phone. It does not read your email, contacts or other Google data. The <a href="/iota-privacy/">privacy policy</a> has the details, and you can <a href="/delete-data.html">delete your data</a> at any time.</p>
 <footer>PhlotaGaming, United States · <a href="mailto:phlotagaming@gmail.com">phlotagaming@gmail.com</a><br>
 <a href="/">Siege Rift</a> · <a href="/iota-privacy/">Privacy policy</a> · <a href="/delete-data.html">Delete your data</a></footer>
 </main>
