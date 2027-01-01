@@ -57,11 +57,11 @@ nav a:hover { color: var(--gold); }
 .scene { position: relative; overflow: hidden; height: calc(340px * var(--s)); background-size: max(100vw, calc(1280px * var(--s))) auto; background-position: 0 100%; background-repeat: no-repeat; }
 .fantasy .scene { background-image: url("art/fantasy.webp"); background-color: #7fa7c9; }
 .scifi .scene { background-image: url("art/scifi.webp"); background-color: #6d2350; }
-/* Twelve units share one lane 1260 sprite pixels long, evenly spaced; what is off screen walks on unseen. */
-.scene .unit { position: absolute; left: calc(125px * var(--s)); bottom: calc(37px * var(--s)); animation: walk var(--t) steps(var(--n)) infinite, march 42s linear infinite; animation-delay: 0s, calc(var(--i) * -3.5s); }
+/* Thirteen units share one lane 1365 sprite pixels long, evenly spaced; what is off screen walks on unseen. */
+.scene .unit { position: absolute; left: calc(125px * var(--s)); bottom: calc(37px * var(--s)); animation: walk var(--t) steps(var(--n)) infinite, march 45.5s linear infinite; animation-delay: 0s, calc(var(--i) * -3.5s); }
 .scene .air { bottom: calc(135px * var(--s)); }
 @keyframes walk { to { background-position-x: calc(var(--w) * var(--n) * var(--s) * -1px); } }
-@keyframes march { to { transform: translateX(calc(1260px * var(--s))); } }
+@keyframes march { to { transform: translateX(calc(1365px * var(--s))); } }
 
 .soil { padding-block: clamp(32px, 4vw, 56px) clamp(48px, 6vw, 80px); text-align: left; background-repeat: repeat-x; background-size: 100% 100%, auto calc(var(--tile) * var(--s) * 1px); }
 .fantasy .soil { --tile: 124; background-color: #43241a; background-image: linear-gradient(#43241ab0, #43241a calc(124px * var(--s))), url("art/fantasy_soil.webp"); }
